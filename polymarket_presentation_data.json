@@ -1,0 +1,211 @@
+{
+  "title": "How to Use Polymarket",
+  "subtitle": "A Beginner's Guide to Prediction Markets",
+  "total_slides": 10,
+  "slides": [
+    {
+      "slide_number": 1,
+      "title": "How to Use Polymarket",
+      "subtitle": "A Beginner's Guide to Prediction Markets",
+      "content": [
+        "Welcome to the comprehensive guide on using Polymarket",
+        "Learn how to participate in decentralized prediction markets",
+        "Make informed predictions on real-world events"
+      ],
+      "visual_elements": [
+        "Polymarket logo",
+        "Abstract crypto background"
+      ],
+      "key_points": []
+    },
+    {
+      "slide_number": 2,
+      "title": "What is Polymarket?",
+      "subtitle": "",
+      "content": [
+        "Polymarket is a decentralized prediction market platform",
+        "Users can bet on outcomes of real-world events using cryptocurrency",
+        "Built on blockchain technology for transparency and security"
+      ],
+      "key_points": [
+        "Politics: Presidential elections, policy outcomes",
+        "Sports: Tournament results, championship winners",
+        "Crypto: Bitcoin price predictions, adoption milestones",
+        "Global News: Economic trends, social events"
+      ],
+      "visual_elements": [
+        "Screenshot of Polymarket homepage highlighting Markets section"
+      ],
+      "additional_info": "No KYC verification required, runs on Polygon and Solana networks"
+    },
+    {
+      "slide_number": 3,
+      "title": "Creating an Account",
+      "subtitle": "",
+      "content": [
+        "Visit polymarket.com",
+        "Click 'Connect Wallet' button (top right corner)",
+        "Select your preferred crypto wallet"
+      ],
+      "key_points": [
+        "Supported wallets: MetaMask, Phantom, Coinbase Wallet, Rainbow Wallet, WalletConnect",
+        "Approve the connection request in your wallet",
+        "No email or personal information required",
+        "You're ready to start trading!"
+      ],
+      "visual_elements": [
+        "Illustration of MetaMask wallet popup",
+        "Connect button interface"
+      ],
+      "additional_info": "Platform is non-custodial - you control your own funds"
+    },
+    {
+      "slide_number": 4,
+      "title": "Navigating the Homepage",
+      "subtitle": "",
+      "content": [
+        "Familiarize yourself with the main interface sections"
+      ],
+      "key_points": [
+        "Markets: Browse all active prediction markets",
+        "Trending: Popular events with high trading volume",
+        "Portfolio: View your active bets and account balance",
+        "Categories: Politics, Sports, Crypto, Entertainment",
+        "Search bar: Find specific markets quickly",
+        "Filter tools: Sort by volume, end date, or category"
+      ],
+      "visual_elements": [
+        "Annotated screenshot highlighting Markets, Trending, Portfolio sections"
+      ],
+      "additional_info": "Clean, intuitive interface designed for easy navigation"
+    },
+    {
+      "slide_number": 5,
+      "title": "Choosing a Market",
+      "subtitle": "",
+      "content": [
+        "Select markets that align with your knowledge and interests"
+      ],
+      "key_points": [
+        "Click on 'Markets' tab to see all options",
+        "Browse by categories or use search function",
+        "Each market shows current probability/odds",
+        "Review trading volume and liquidity",
+        "Check market resolution date",
+        "Read market rules and resolution criteria carefully",
+        "Click on a market card to view full details"
+      ],
+      "visual_elements": [
+        "Example of market card showing question and outcome options"
+      ],
+      "additional_info": "Market prices reflect real-time probability based on trader sentiment"
+    },
+    {
+      "slide_number": 6,
+      "title": "Placing a Bet",
+      "subtitle": "",
+      "content": [
+        "Execute your first trade with confidence"
+      ],
+      "key_points": [
+        "Select your outcome: 'Yes' or 'No'",
+        "Enter amount in USDC (stablecoin pegged to $1)",
+        "Choose order type: Market order (instant) or Limit order (set price)",
+        "Review share price (between $0.01 and $1.00)",
+        "Confirm transaction via your connected wallet",
+        "Share prices reflect outcome probability",
+        "Tip: Only use funds you're willing to risk"
+      ],
+      "visual_elements": [
+        "Screenshot of betting interface with amount box and confirm button"
+      ],
+      "additional_info": "Winning shares pay out at $1.00 each when market resolves"
+    },
+    {
+      "slide_number": 7,
+      "title": "Viewing Your Portfolio",
+      "subtitle": "",
+      "content": [
+        "Track and manage your active positions"
+      ],
+      "key_points": [
+        "Click 'Portfolio' in the navigation bar",
+        "Positions: See all active bets and current value",
+        "Open Orders: View pending limit orders",
+        "History: Check completed and resolved markets",
+        "Profit/Loss chart: Track performance over time",
+        "Monitor markets for real-time updates",
+        "Sell shares early if odds shift favorably"
+      ],
+      "visual_elements": [
+        "Annotated portfolio screenshot showing open bets and balances"
+      ],
+      "additional_info": "You can sell shares anytime before market resolution"
+    },
+    {
+      "slide_number": 8,
+      "title": "Claiming Winnings",
+      "subtitle": "",
+      "content": [
+        "Collect your profits after market resolution"
+      ],
+      "key_points": [
+        "Markets resolve after real-world event concludes",
+        "Winning shares automatically valued at $1.00 each",
+        "Navigate to Portfolio > History",
+        "Look for 'Claim' button on resolved markets",
+        "Click 'Claim Winnings' and sign transaction",
+        "Funds automatically return to your wallet (USDC)",
+        "Losing shares expire worthless at $0.00"
+      ],
+      "visual_elements": [
+        "Screenshot of resolved market with Claim button highlighted"
+      ],
+      "additional_info": "Resolution uses trusted oracles and official data sources"
+    },
+    {
+      "slide_number": 9,
+      "title": "Tips for Beginners",
+      "subtitle": "",
+      "content": [
+        "Best practices for successful prediction market trading"
+      ],
+      "key_points": [
+        "Start small: Begin with modest amounts ($10-$50)",
+        "Focus on markets you understand well",
+        "Research before betting: Use multiple information sources",
+        "Check market liquidity before placing large bets",
+        "Use only a secure, reputable wallet",
+        "Read market rules and resolution criteria carefully",
+        "Don't let emotions guide your trades",
+        "Consider selling early to lock in profits",
+        "Diversify across multiple markets"
+      ],
+      "visual_elements": [
+        "Illustration of smart betting icon or caution symbol"
+      ],
+      "additional_info": "Polymarket charges no direct trading fees, only network fees"
+    },
+    {
+      "slide_number": 10,
+      "title": "Resources & Support",
+      "subtitle": "",
+      "content": [
+        "Where to get help and learn more"
+      ],
+      "key_points": [
+        "Polymarket Help Center: help.polymarket.com",
+        "Official Documentation: docs.polymarket.com",
+        "Community Discord: Join for discussions and tips",
+        "Twitter/X: Follow @Polymarket for updates",
+        "Track market trends on homepage",
+        "Polymarket Whales: Monitor large trades",
+        "Educational guides and tutorials available"
+      ],
+      "visual_elements": [
+        "Icons for Help Center, Discord, Twitter"
+      ],
+      "additional_info": "Active community ready to help newcomers"
+    }
+  ]
+}
